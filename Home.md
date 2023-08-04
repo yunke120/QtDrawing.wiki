@@ -12,6 +12,18 @@
 | Resources | 资源文件夹    |
 
 其中`items/`中的图元继承关系为
+```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
+flowchart TD
+	A(QGraphicsObject)
+	B(MBaseObject)
+  B --> A
+	
+	MEllipseObject --> B  
+	MLineObject --> B  
+	MRectObject --> B  
+	MTextObject --> B  
+```
 
 `views`中的`QGraphicsBaseView`继承于`QGraphicsView`
 `scenes`中的`QGraphicsBaseScene`继承于`QGraphicsScene`
