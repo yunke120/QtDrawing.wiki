@@ -3,7 +3,6 @@
 
 ## 2 构建目录
 
-![输入图片说明](https://foruda.gitee.com/images/1661825928771959863/b213b1af_9297417.png "屏幕截图")
 | 文件夹       | 说明       |
 |-----------|----------|
 | bin       | 目标文件生成目录 |
@@ -13,7 +12,6 @@
 | Resources | 资源文件夹    |
 其中`items/`中的图元继承关系为
 
-![输入图片说明](https://foruda.gitee.com/images/1661826453058831024/fc35ae78_9297417.png "屏幕截图")
 `views`中的`QGraphicsBaseView`继承于`QGraphicsView`
 `scenes`中的`QGraphicsBaseScene`继承于`QGraphicsScene`
 ## 代码说明
