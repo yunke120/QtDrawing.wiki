@@ -10,6 +10,7 @@
 | views     | 视图代码     |
 | scenes    | 场景代码     |
 | Resources | 资源文件夹    |
+
 其中`items/`中的图元继承关系为
 
 `views`中的`QGraphicsBaseView`继承于`QGraphicsView`
