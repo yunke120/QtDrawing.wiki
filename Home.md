@@ -14,7 +14,7 @@
 其中`items/`中的图元继承关系为
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
-flowchart TD
+flowchart DT
 	A(QGraphicsObject)
 	B(MBaseObject)
   B --> A
